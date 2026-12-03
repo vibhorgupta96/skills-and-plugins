@@ -12,9 +12,15 @@ activated automatically.
 | PR impact analyzer | Find affected consumers, contracts, and tests | [pr-impact-analyzer](skills/pr-impact-analyzer/SKILL.md) |
 | PR babysitter | Monitor CI and review feedback without writing to GitHub | [pr-babysitter](skills/pr-babysitter/SKILL.md) |
 | Teach | Learn a topic across sessions; writes to a dedicated learning workspace | [teach](skills/teach/SKILL.md) |
+| Learn by doing | Work through a real task with hints, predictions, and feedback | [learn-by-doing](skills/learn-by-doing/SKILL.md) |
+| Own your changes | Check your understanding of a selected diff after the work is done | [own-your-changes](skills/own-your-changes/SKILL.md) |
 | Codebase guide | Explain architecture and write an onboarding guide if requested | [create-codebase-docs](skills/create-codebase-docs/SKILL.md) |
 | UML diagrammer | Author and validate Mermaid architecture and workflow diagrams | [mermaid-diagrams](skills/mermaid-diagrams/SKILL.md) |
 | API contract review | Detect changes that could break existing clients | [api-contract-review](skills/api-contract-review/SKILL.md) |
+| Safe to publish | Check what a proposed Git publication would expose | [safe-to-publish](skills/safe-to-publish/SKILL.md) |
+| Persona feedback | Review a draft from selected audience perspectives | [persona-feedback](skills/persona-feedback/SKILL.md) |
+| Decision capture | Record an agreed decision, its tradeoffs, and when to revisit it | [decision-capture](skills/decision-capture/SKILL.md) |
+| Tech debt triage | Rank cleanup by recurring friction and the work it would unlock | [tech-debt-triage](skills/tech-debt-triage/SKILL.md) |
 | Cross-agent authoring tools | Author and validate skills across agent hosts | [Agent Skills Toolkit](UPSTREAMS.md#optional-plugins) |
 | Compound Engineering | Try an integrated engineering workflow | [Upstream plugin](UPSTREAMS.md#optional-plugins) |
 | Caveman | Try a terse writing mode | [Upstream plugin](UPSTREAMS.md#optional-plugins) |

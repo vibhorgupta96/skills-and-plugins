@@ -12,6 +12,8 @@ separate implementation or plugin you can inspect or install yourself.
 | pr-babysitter | [OpenAI Codex babysit-pr](https://github.com/openai/codex/tree/main/.codex/skills/babysit-pr) | — | Local read-only workflow; public counterpart can also retry CI and write changes. No upstream files copied. |
 | api-contract-review | [oasdiff](https://github.com/oasdiff/oasdiff) | — | Local skill; optional public CLI for OpenAPI comparison. |
 | goal-contract, pr-impact-analyzer | — | — | Local skills; no upstream dependency. |
+| safe-to-publish, persona-feedback, decision-capture, tech-debt-triage | — | — | Original local skills; no upstream dependency. |
+| learn-by-doing, own-your-changes | — | — | Original local learning skills; no upstream dependency. |
 
 The Matt Pocock snapshots retain their upstream invocation metadata. The Mermaid
 copy retains its standard `compatibility` field. Some host-specific validators
